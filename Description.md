@@ -1,12 +1,3 @@
-- [agg](https://github.com/alexkalmuk/sysid-sandbox/wiki/Launching-MPC-LSRC-example)
+Here we provide information on how to launch the algorithm in various configurations
 
-<ul>
-  <li>Top level page
-    <ul>
-      <li> 
-          [agg](https://github.com/alexkalmuk/sysid-sandbox/wiki/Launching-MPC-LSRC-example) 
-      </li>
-      <li>Sub-page two</li>
-    </ul>
-  </li>
-</ul>
+- [Launching MPC LSRC example](https://github.com/alexkalmuk/sysid-sandbox/wiki/Launching-MPC-LSRC-example)
