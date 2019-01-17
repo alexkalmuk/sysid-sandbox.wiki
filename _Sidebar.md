@@ -1,4 +1,4 @@
 ## General Topics
 
 ### Overview
-* [[Contributing]]
+* [[Launching MPC LSRC example]]
